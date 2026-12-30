@@ -1,3 +1,5 @@
+NOTE: You must have java downloaded before using this code.
+
 ## Features
 
 - **450 Spanish review questions** across 9 categories.

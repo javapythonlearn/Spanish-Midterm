@@ -1,0 +1,458 @@
+Present|Conjugate tener for yo in the present.|tengo
+Present|Conjugate venir for nosotros in the present.|venimos
+Present|Conjugate hacer for tú in the present.|haces
+Present|Conjugate salir for yo in the present.|salgo
+Present|Conjugate decir for ellos in the present.|dicen
+Present|Conjugate poner for yo in the present.|pongo
+Present|Conjugate conocer for yo in the present.|conozco
+Present|Conjugate saber for yo in the present.|sé
+Present|Conjugate estar for vosotros in the present.|estáis
+Present|Conjugate ser for nosotros in the present.|somos
+Present|Conjugate dormir for él in the present.|duerme
+Present|Conjugate pedir for yo in the present.|pido
+Present|Conjugate jugar for tú in the present.|juegas
+Present|Conjugate empezar for ellos in the present.|empiezan
+Present|Conjugate repetir for nosotros in the present.|repetimos
+Present|Conjugate poder for yo in the present.|puedo
+Present|Conjugate querer for ella in the present.|quiere
+Present|Conjugate pensar for nosotros in the present.|pensamos
+Present|Conjugate oír for yo in the present.|oigo
+Present|Conjugate dar for tú in the present.|das
+Present|Conjugate ver for ellos in the present.|ven
+Present|Conjugate traer for yo in the present.|traigo
+Present|Conjugate conducir for yo in the present.|conduzco
+Present|Conjugate elegir for él in the present.|elige
+Present|Conjugate seguir for yo in the present.|sigo
+Present|Conjugate jugar for nosotros in the present.|jugamos
+Present|Conjugate pedir for ellos in the present.|piden
+Present|Conjugate dormir for nosotros in the present.|dormimos
+Present|Conjugate preferir for tú in the present.|prefieres
+Present|Conjugate entender for ella in the present.|entiende
+Present|Conjugate volver for ellos in the present.|vuelven
+Present|Conjugate contar for yo in the present.|cuento
+Present|Conjugate empezar for yo in the present.|empiezo
+Present|Conjugate buscar for yo in the present.|busco
+Present|Conjugate pagar for yo in the present.|pago
+Present|Conjugate llegar for yo in the present.|llego
+Present|Conjugate construir for ellos in the present.|construyen
+Present|Conjugate incluir for tú in the present.|incluyes
+Present|Conjugate huir for nosotros in the present.|huimos
+Present|Conjugate tener for ellos in the present.|tienen
+Present|Conjugate venir for yo in the present.|vengo
+Present|Conjugate ir for nosotros in the present.|vamos
+Present|Conjugate ser for vosotros in the present.|sois
+Present|Conjugate estar for yo in the present.|estoy
+Present|Conjugate haber for él in the present.|ha
+Present|Conjugate valer for yo in the present.|valgo
+Present|Conjugate caer for yo in the present.|caigo
+Present|Conjugate dar for nosotros in the present.|damos
+Present|Conjugate saber for ellos in the present.|saben
+Present|Complete: Yo ___ que tienes razón. (pensar)|pienso
+Present|Complete: Ella ___ ocho horas cada noche. (dormir)|duerme
+
+OD/OI|Replace el libro with a direct object pronoun.|lo
+OD/OI|Replace la profesora with a direct object pronoun.|la
+OD/OI|Replace los zapatos with a direct object pronoun.|los
+OD/OI|Replace las flores with a direct object pronoun.|las
+OD/OI|Replace a María with an indirect object pronoun.|le
+OD/OI|Replace a mis amigos with an indirect object pronoun.|les
+OD/OI|What is the direct object pronoun for yo?|me
+OD/OI|What is the indirect object pronoun for nosotros?|nos
+OD/OI|What is the direct object pronoun for tú?|te
+OD/OI|What is the indirect object pronoun for vosotros?|os
+OD/OI|Change Doy el regalo a Juan using both object pronouns.|Se lo doy
+OD/OI|Change Ella compra las flores using a direct object pronoun.|Ella las compra
+OD/OI|Change Escribo una carta a mi madre using both object pronouns.|Se la escribo
+OD/OI|Change Leo los libros using a direct object pronoun.|Los leo
+OD/OI|Change Veo a mis amigos using a direct object pronoun.|Los veo
+OD/OI|Change Juan da el dinero a nosotros using both pronouns.|Juan nos lo da
+OD/OI|Change Ella explica la lección a mí using both pronouns.|Ella me la explica
+OD/OI|Change Nosotros compramos el coche using a direct object pronoun.|Lo compramos
+OD/OI|Change Tú mandas un mensaje a ella using both pronouns.|Se lo mandas
+OD/OI|Change El profesor enseña español a nosotros using both pronouns.|El profesor nos lo enseña
+OD/OI|What indirect object pronoun replaces a él?|le
+OD/OI|What indirect object pronoun replaces a ellas?|les
+OD/OI|What direct object pronoun replaces la comida?|la
+OD/OI|What direct object pronoun replaces los estudiantes?|los
+OD/OI|What direct object pronoun replaces las cartas?|las
+OD/OI|Complete: Yo ___ veo. (a ti)|te
+OD/OI|Complete: Ella ___ escribe una carta. (a nosotros)|nos
+OD/OI|Complete: Nosotros ___ damos el regalo. (a ellos)|les
+OD/OI|Complete: Tú ___ compras un libro. (a mí)|me
+OD/OI|Complete: Él ___ llama. (a ella)|la
+OD/OI|Complete: Yo ___ necesito. (el teléfono)|lo
+OD/OI|Complete: Ella ___ conoce. (a nosotros)|nos
+OD/OI|Complete: Nosotros ___ invitamos. (a ellas)|las
+OD/OI|Complete: Mi padre ___ prepara la cena. (a mí)|me
+OD/OI|Complete: El profesor ___ explica la tarea. (a ellos)|les
+OD/OI|Change Juan me da el libro using a direct object pronoun too.|Juan me lo da
+OD/OI|Change Ella nos compra los regalos using a direct object pronoun too.|Ella nos los compra
+OD/OI|Change Yo te mando la carta using a direct object pronoun too.|Yo te la mando
+OD/OI|Change Nosotros les damos las flores using a direct object pronoun too.|Nosotros se las damos
+OD/OI|Change Tú me prestas el lápiz using a direct object pronoun too.|Tú me lo prestas
+OD/OI|Where does a pronoun usually go before a conjugated verb?|before the verb
+OD/OI|Where does a pronoun attach to an infinitive?|at the end
+OD/OI|Where does a pronoun attach to a positive command?|at the end
+OD/OI|What happens to le when followed by lo?|se
+OD/OI|What happens to les when followed by la?|se
+OD/OI|Complete: ¿Puedes ayudar___? (a mí)|me
+OD/OI|Complete: Voy a comprar___ mañana. (el libro)|lo
+OD/OI|Complete: No ___ digas. (a él)|se
+OD/OI|Complete: Ella está leyéndo___. (el libro)|lo
+OD/OI|Complete: Quiero comprar___ para ti. (las flores)|las
+
+Gustar|Complete: A mí ___ gusta el chocolate.|me
+Gustar|Complete: A nosotros ___ gustan los deportes.|nos
+Gustar|Complete: A ellos ___ gusta bailar.|les
+Gustar|Complete: A ti ___ gustan las películas.|te
+Gustar|Complete: A ella ___ gusta la música.|le
+Gustar|Complete: A vosotros ___ gusta estudiar.|os
+Gustar|Complete: A Juan y a mí ___ gusta correr.|nos
+Gustar|Complete: A mis padres ___ gustan los libros.|les
+Gustar|Choose the correct form: Me ___ las manzanas.|gustan
+Gustar|Choose the correct form: Le ___ jugar al tenis.|gusta
+Gustar|Complete: A usted ___ gusta viajar.|le
+Gustar|Complete: A mí no ___ gustan las verduras.|me
+Gustar|Complete: A nosotros nos ___ la comida mexicana.|gusta
+Gustar|Complete: A ellas les ___ los perros.|gustan
+Gustar|Complete: A ti te ___ la clase de español.|gusta
+Gustar|Complete: A él le ___ las canciones.|gustan
+Gustar|Complete: A vosotros os ___ las matemáticas.|gustan
+Gustar|Complete: A mí me ___ correr y nadar.|gusta
+Gustar|Complete: A nosotros nos ___ los videojuegos.|gustan
+Gustar|Complete: A María le ___ mucho leer.|gusta
+Gustar|Complete: A mis amigos les ___ viajar.|gusta
+Gustar|Complete: A ti te ___ los deportes extremos.|gustan
+Gustar|Complete: A Juan le ___ las películas de acción.|gustan
+Gustar|Complete: A mí me ___ el fútbol.|gusta
+Gustar|Complete: A ellas les ___ la historia.|gusta
+Gustar|What form of gustar is used with one singular noun?|gusta
+Gustar|What form of gustar is used with plural nouns?|gustan
+Gustar|What indirect object pronoun goes with yo?|me
+Gustar|What indirect object pronoun goes with tú?|te
+Gustar|What indirect object pronoun goes with él?|le
+Gustar|What indirect object pronoun goes with nosotros?|nos
+Gustar|What indirect object pronoun goes with vosotros?|os
+Gustar|What indirect object pronoun goes with ellos?|les
+Gustar|Complete: A mí ___ encanta la música.|me
+Gustar|Complete: A ellos ___ interesan las ciencias.|les
+Gustar|Complete: A nosotros ___ molesta el ruido.|nos
+Gustar|Complete: A ella ___ fascinan los animales.|le
+Gustar|Complete: A ti ___ importa la nota.|te
+Gustar|Complete: A mí no ___ gustan los exámenes.|me
+Gustar|Complete: A ustedes ___ interesa el arte.|les
+Gustar|Complete: A mi hermano ___ encanta jugar.|le
+Gustar|Complete: A mis amigos ___ molesta la lluvia.|les
+Gustar|Complete: A nosotros ___ interesa la política.|nos
+Gustar|Complete: A usted ___ gustan los libros.|le
+Gustar|Complete: A mí me ___ mucho las vacaciones.|gustan
+Gustar|Complete: A ella le ___ cantar.|gusta
+Gustar|Complete: A vosotros os ___ el chocolate.|gusta
+Gustar|Complete: A ellos les ___ las clases difíciles.|gustan
+Gustar|Complete: A ti te ___ aprender idiomas.|gusta
+
+Pretérito|Conjugate tener for yo in the preterite.|tuve
+Pretérito|Conjugate estar for él in the preterite.|estuvo
+Pretérito|Conjugate hacer for yo in the preterite.|hice
+Pretérito|Conjugate hacer for él in the preterite.|hizo
+Pretérito|Conjugate poder for nosotros in the preterite.|pudimos
+Pretérito|Conjugate poner for ellos in the preterite.|pusieron
+Pretérito|Conjugate venir for tú in the preterite.|viniste
+Pretérito|Conjugate decir for yo in the preterite.|dije
+Pretérito|Conjugate decir for ellos in the preterite.|dijeron
+Pretérito|Conjugate traer for yo in the preterite.|traje
+Pretérito|Conjugate saber for yo in the preterite.|supe
+Pretérito|Conjugate querer for él in the preterite.|quiso
+Pretérito|Conjugate andar for yo in the preterite.|anduve
+Pretérito|Conjugate ser for yo in the preterite.|fui
+Pretérito|Conjugate ir for nosotros in the preterite.|fuimos
+Pretérito|Conjugate hablar for yo in the preterite.|hablé
+Pretérito|Conjugate comer for ellos in the preterite.|comieron
+Pretérito|Conjugate dormir for él in the preterite.|durmió
+Pretérito|Conjugate pedir for ellos in the preterite.|pidieron
+Pretérito|Conjugate buscar for yo in the preterite.|busqué
+Pretérito|Conjugate tener for ellos in the preterite.|tuvieron
+Pretérito|Conjugate estar for nosotros in the preterite.|estuvimos
+Pretérito|Conjugate hacer for tú in the preterite.|hiciste
+Pretérito|Conjugate poder for yo in the preterite.|pude
+Pretérito|Conjugate poner for yo in the preterite.|puse
+Pretérito|Conjugate venir for ellos in the preterite.|vinieron
+Pretérito|Conjugate querer for nosotros in the preterite.|quisimos
+Pretérito|Conjugate saber for ella in the preterite.|supo
+Pretérito|Conjugate andar for ellos in the preterite.|anduvieron
+Pretérito|Conjugate traer for ellos in the preterite.|trajeron
+Pretérito|Conjugate conducir for yo in the preterite.|conduje
+Pretérito|Conjugate traducir for ellos in the preterite.|tradujeron
+Pretérito|Conjugate leer for él in the preterite.|leyó
+Pretérito|Conjugate creer for ellos in the preterite.|creyeron
+Pretérito|Conjugate caer for yo in the preterite.|caí
+Pretérito|Conjugate oír for él in the preterite.|oyó
+Pretérito|Conjugate pedir for yo in the preterite.|pedí
+Pretérito|Conjugate repetir for ella in the preterite.|repitió
+Pretérito|Conjugate servir for ellos in the preterite.|sirvieron
+Pretérito|Conjugate morir for él in the preterite.|murió
+Pretérito|Conjugate jugar for yo in the preterite.|jugué
+Pretérito|Conjugate empezar for yo in the preterite.|empecé
+Pretérito|Conjugate pagar for yo in the preterite.|pagué
+Pretérito|Conjugate llegar for yo in the preterite.|llegué
+Pretérito|Conjugate dar for yo in the preterite.|di
+Pretérito|Conjugate ver for nosotros in the preterite.|vimos
+Pretérito|Conjugate ir for ellos in the preterite.|fueron
+Pretérito|Conjugate ser for ella in the preterite.|fue
+Pretérito|Conjugate hacer for ellos in the preterite.|hicieron
+Pretérito|Complete: Ayer yo ___ al cine. (ir)|fui
+
+Imperfecto|Conjugate ser for yo in the imperfect.|era
+Imperfecto|Conjugate ir for tú in the imperfect.|ibas
+Imperfecto|Conjugate ver for nosotros in the imperfect.|veíamos
+Imperfecto|Conjugate hablar for ellos in the imperfect.|hablaban
+Imperfecto|Conjugate comer for yo in the imperfect.|comía
+Imperfecto|Conjugate vivir for vosotros in the imperfect.|vivíais
+Imperfecto|Conjugate tener for ella in the imperfect.|tenía
+Imperfecto|Conjugate hacer for nosotros in the imperfect.|hacíamos
+Imperfecto|Conjugate estar for tú in the imperfect.|estabas
+Imperfecto|Conjugate jugar for ellos in the imperfect.|jugaban
+Imperfecto|Conjugate ser for nosotros in the imperfect.|éramos
+Imperfecto|Conjugate ir for ellos in the imperfect.|iban
+Imperfecto|Conjugate ver for yo in the imperfect.|veía
+Imperfecto|Conjugate tener for vosotros in the imperfect.|teníais
+Imperfecto|Conjugate hacer for ella in the imperfect.|hacía
+Imperfecto|Conjugate poder for yo in the imperfect.|podía
+Imperfecto|Conjugate querer for tú in the imperfect.|querías
+Imperfecto|Conjugate saber for nosotros in the imperfect.|sabíamos
+Imperfecto|Conjugate venir for ellos in the imperfect.|venían
+Imperfecto|Conjugate decir for yo in the imperfect.|decía
+Imperfecto|Conjugate poner for ella in the imperfect.|ponía
+Imperfecto|Conjugate salir for nosotros in the imperfect.|salíamos
+Imperfecto|Conjugate dormir for ellos in the imperfect.|dormían
+Imperfecto|Conjugate pedir for tú in the imperfect.|pedías
+Imperfecto|Conjugate pensar for yo in the imperfect.|pensaba
+Imperfecto|Conjugate empezar for nosotros in the imperfect.|empezábamos
+Imperfecto|Conjugate buscar for ella in the imperfect.|buscaba
+Imperfecto|Conjugate estudiar for vosotros in the imperfect.|estudiabais
+Imperfecto|Conjugate escribir for ellos in the imperfect.|escribían
+Imperfecto|Conjugate aprender for nosotros in the imperfect.|aprendíamos
+Imperfecto|Complete: Cuando era niño, yo ___ al fútbol todos los días. (jugar)|jugaba
+Imperfecto|Complete: Nosotros ___ muy felices. (ser)|éramos
+Imperfecto|Complete: Ella siempre ___ temprano. (levantarse)|se levantaba
+Imperfecto|Complete: Mis amigos ___ en Nueva York. (vivir)|vivían
+Imperfecto|Complete: Tú ___ mucha televisión. (ver)|veías
+Imperfecto|Complete: De pequeño, yo ___ miedo a la oscuridad. (tener)|tenía
+Imperfecto|Complete: Antes nosotros ___ al parque. (ir)|íbamos
+Imperfecto|Complete: Mi abuelo ___ historias interesantes. (contar)|contaba
+Imperfecto|Complete: Vosotros ___ mucho español. (estudiar)|estudiabais
+Imperfecto|Complete: Ellos ___ la verdad. (saber)|sabían
+Imperfecto|Complete: Cuando llovía, nosotros ___ en casa. (estar)|estábamos
+Imperfecto|Complete: Yo ___ ocho años. (tener)|tenía
+Imperfecto|Complete: Ella ___ muy simpática. (ser)|era
+Imperfecto|Complete: Todos los veranos nosotros ___ a México. (viajar)|viajábamos
+Imperfecto|Complete: Tú ___ la guitarra cada día. (tocar)|tocabas
+Imperfecto|Complete: Los estudiantes ___ mucho. (leer)|leían
+Imperfecto|Complete: Yo ___ la televisión cuando era pequeño. (mirar)|miraba
+Imperfecto|Complete: Nosotros ___ en el patio. (jugar)|jugábamos
+Imperfecto|Complete: Ellas ___ canciones en clase. (cantar)|cantaban
+Imperfecto|Complete: Mi familia ___ junta los domingos. (comer)|comía
+
+Accents|Correct the spelling: telefono.|teléfono
+Accents|Correct the spelling: arbol.|árbol
+Accents|Correct the spelling: lapiz.|lápiz
+Accents|Correct the spelling: dificil.|difícil
+Accents|Correct the spelling: tambien.|también
+Accents|Correct the spelling: despues.|después
+Accents|Correct the spelling: ingles.|inglés
+Accents|Does joven need an accent mark?|no
+Accents|Correct the spelling: rapido.|rápido
+Accents|Correct the spelling: cancion.|canción
+Accents|Does examen need an accent mark?|no
+Accents|Correct the spelling: lapices.|lápices
+Accents|Correct the spelling: musica.|música
+Accents|Correct the spelling: pajaro.|pájaro
+Accents|Correct the spelling: sabado.|sábado
+Accents|Correct the spelling: miercoles.|miércoles
+Accents|Correct the spelling: debil.|débil
+Accents|Correct the spelling: facil.|fácil
+Accents|Correct the spelling: jovenes.|jóvenes
+Accents|Correct the spelling: imagen.|imagen
+Accents|Correct the spelling: imagenes.|imágenes
+Accents|Correct the spelling: dificilmente.|difícilmente
+Accents|Correct the spelling: rapidamente.|rápidamente
+Accents|Correct the spelling: corazon.|corazón
+Accents|Correct the spelling: informacion.|información
+Accents|Correct the spelling: telefono movil.|teléfono móvil
+Accents|Correct the spelling: numero.|número
+Accents|Correct the spelling: ultimo.|último
+Accents|Correct the spelling: proximo.|próximo
+Accents|Correct the spelling: examenes.|exámenes
+Accents|Correct the spelling: lapices de colores.|lápices de colores
+Accents|Correct the spelling: arboles.|árboles
+Accents|Correct the spelling: pajaro.|pájaro
+Accents|Correct the spelling: dificil.|difícil
+Accents|Correct the spelling: tambien.|también
+Accents|Correct the spelling: despues.|después
+Accents|Correct the spelling: ingles.|inglés
+Accents|Correct the spelling: jovenes.|jóvenes
+Accents|Correct the spelling: camion.|camión
+Accents|Correct the spelling: examen final.|examen final
+Accents|Correct the spelling: matematicas.|matemáticas
+Accents|Correct the spelling: biologia.|biología
+Accents|Correct the spelling: geografia.|geografía
+Accents|Correct the spelling: fotografia.|fotografía
+Accents|Correct the spelling: energia.|energía
+Accents|Correct the spelling: pais.|país
+Accents|Correct the spelling: raiz.|raíz
+Accents|Correct the spelling: baul.|baúl
+Accents|Correct the spelling: oido.|oído
+Accents|Correct the spelling: Maria.|María
+
+SE|Complete: Yo ___ levanto a las siete.|me
+SE|Complete: Ella ___ lava las manos.|se
+SE|Complete: Nosotros ___ acostamos temprano.|nos
+SE|Complete: Tú ___ duchas por la mañana.|te
+SE|Complete: Ellos ___ despiertan tarde.|se
+SE|Complete: A Juan ___ le olvidó la tarea.|se
+SE|Complete: A mí ___ me cayó el teléfono.|se
+SE|Complete: ___ habla español aquí. (impersonal)|se
+SE|Complete: A nosotros ___ nos perdió el mapa.|se
+SE|Complete: Mi hermano ___ viste rápidamente.|se
+SE|Complete: Yo ___ cepillo los dientes.|me
+SE|Complete: Ellas ___ maquillan antes de salir.|se
+SE|Complete: Nosotros ___ divertimos mucho.|nos
+SE|Complete: Tú ___ pones los zapatos.|te
+SE|Complete: Mi padre ___ afeita cada mañana.|se
+SE|Complete: A ella ___ le rompieron las gafas.|se
+SE|Complete: A nosotros ___ nos olvidó comprar pan.|se
+SE|Complete: A los estudiantes ___ les perdió el libro.|se
+SE|Complete: En esta escuela ___ estudia mucho.|se
+SE|Complete: Aquí ___ vive bien.|se
+SE|Complete: Yo ___ siento cansado.|me
+SE|Complete: Ellos ___ llaman todos los días.|se
+SE|Complete: Tú ___ acuerdas de mí.|te
+SE|Complete: Nosotros ___ quedamos en casa.|nos
+SE|Complete: Ella ___ preocupa por sus amigos.|se
+SE|Complete: A mí ___ me olvidaron las llaves.|se
+SE|Complete: A Juan ___ le cayó el vaso.|se
+SE|Complete: A nosotros ___ nos acabó la comida.|se
+SE|Complete: ___ venden libros en esta tienda. (impersonal)|se
+SE|Complete: ___ necesita estudiar para aprobar. (impersonal)|se
+SE|Complete: Mi hermana ___ peina antes de salir.|se
+SE|Complete: Yo ___ despierto a las seis.|me
+SE|Complete: Vosotros ___ sentáis aquí.|os
+SE|Complete: Ellos ___ bañan en la piscina.|se
+SE|Complete: Tú ___ duermes tarde.|te
+SE|Complete: Nosotros ___ lavamos las manos.|nos
+SE|Complete: A ella ___ le olvidó la contraseña.|se
+SE|Complete: A mí ___ me perdió el autobús.|se
+SE|Complete: En México ___ habla español.|se
+SE|Complete: En esta tienda ___ venden zapatos.|se
+SE|Complete: Mi madre ___ pone el abrigo.|se
+SE|Complete: Los niños ___ acuestan temprano.|se
+SE|Complete: Yo ___ voy a dormir.|me
+SE|Complete: Ella ___ siente feliz.|se
+SE|Complete: Nosotros ___ reunimos los viernes.|nos
+SE|Complete: A ellos ___ les rompió la computadora.|se
+SE|Complete: A mi hermano ___ le olvidaron los deberes.|se
+SE|Complete: ___ trabaja mucho en esta ciudad. (impersonal)|se
+SE|Complete: Tú ___ lavas la cara.|te
+SE|Complete: Ellas ___ preparan para el examen.|se
+
+Adverbs|Turn rápido into an adverb.|rápidamente
+Adverbs|Turn fácil into an adverb.|fácilmente
+Adverbs|Turn lento into an adverb.|lentamente
+Adverbs|Turn feliz into an adverb.|felizmente
+Adverbs|Turn perfecto into an adverb.|perfectamente
+Adverbs|What is the Spanish adverb meaning usually?|normalmente
+Adverbs|What is the Spanish adverb meaning carefully?|cuidadosamente
+Adverbs|What is the Spanish adverb meaning yesterday?|ayer
+Adverbs|What is the Spanish adverb meaning tomorrow?|mañana
+Adverbs|What is the Spanish adverb meaning always?|siempre
+Adverbs|What is the Spanish adverb meaning never?|nunca
+Adverbs|What is the Spanish adverb meaning sometimes?|a veces
+Adverbs|What is the Spanish adverb meaning often?|frecuentemente
+Adverbs|What is the Spanish adverb meaning here?|aquí
+Adverbs|What is the Spanish adverb meaning there?|allí
+Adverbs|What is the Spanish adverb meaning very?|muy
+Adverbs|What is the Spanish adverb meaning almost?|casi
+Adverbs|What is the Spanish adverb meaning well?|bien
+Adverbs|What is the Spanish adverb meaning badly?|mal
+Adverbs|What is the Spanish adverb meaning too much?|demasiado
+Adverbs|Turn claro into an adverb.|claramente
+Adverbs|Turn tranquilo into an adverb.|tranquilamente
+Adverbs|Turn especial into an adverb.|especialmente
+Adverbs|Turn probable into an adverb.|probablemente
+Adverbs|Turn usual into an adverb.|usualmente
+Adverbs|Turn triste into an adverb.|tristemente
+Adverbs|Turn inteligente into an adverb.|inteligentemente
+Adverbs|Turn rápido into an adverb in a sentence: Ella corre ___.|rápidamente
+Adverbs|Complete: Él habla español ___. (well)|bien
+Adverbs|Complete: Nosotros llegamos ___. (late)|tarde
+Adverbs|Complete: Ella estudia ___. (a lot)|mucho
+Adverbs|Complete: Yo casi ___ como carne. (never)|nunca
+Adverbs|Complete: Mi hermano corre ___. (fast)|rápidamente
+Adverbs|Complete: Ellos trabajan ___. (carefully)|cuidadosamente
+Adverbs|Complete: Tú siempre llegas ___. (early)|temprano
+Adverbs|Complete: Nosotros vivimos ___. (near)|cerca
+Adverbs|Complete: El perro está ___. (outside)|afuera
+Adverbs|Complete: Ella canta ___. (beautifully)|hermosamente
+Adverbs|What suffix is commonly added to feminine adjectives to form adverbs?|mente
+Adverbs|What happens to an adjective's accent when mente is added?|it keeps it
+Adverbs|What is the opposite of siempre?|nunca
+Adverbs|What is the opposite of bien?|mal
+Adverbs|What is the opposite of cerca?|lejos
+Adverbs|What is the opposite of temprano?|tarde
+Adverbs|What is the Spanish adverb meaning already?|ya
+Adverbs|What is the Spanish adverb meaning still?|todavía
+Adverbs|What is the Spanish adverb meaning then?|entonces
+Adverbs|What is the Spanish adverb meaning quickly?|rápidamente
+Adverbs|What is the Spanish adverb meaning especially?|especialmente
+
+Por vs. Para|Complete: Este regalo es ___ mi madre.|para
+Por vs. Para|Complete: Gracias ___ ayudarme.|por
+Por vs. Para|Complete: Estudio ___ aprender español.|para
+Por vs. Para|Complete: Caminamos ___ el parque.|por
+Por vs. Para|Complete: Necesito terminar el proyecto ___ mañana.|para
+Por vs. Para|Complete: Pagué diez dólares ___ el libro.|por
+Por vs. Para|Complete: Salimos ___ Madrid el lunes.|para
+Por vs. Para|Complete: Lo hice ___ ti.|por
+Por vs. Para|Complete: Trabajo ___ ganar dinero.|para
+Por vs. Para|Complete: Voy a estar aquí ___ dos horas.|por
+Por vs. Para|Complete: Este tren pasa ___ Nueva York.|por
+Por vs. Para|Complete: Necesito el ensayo ___ el viernes.|para
+Por vs. Para|Complete: Caminé ___ tres horas.|por
+Por vs. Para|Complete: Este regalo es ___ Juan.|para
+Por vs. Para|Complete: Gracias ___ el regalo.|por
+Por vs. Para|Complete: Voy ___ la escuela.|para
+Por vs. Para|Complete: Lo compré ___ veinte euros.|por
+Por vs. Para|Complete: Estudio ___ ser médico.|para
+Por vs. Para|Complete: Salimos ___ la mañana.|por
+Por vs. Para|Complete: Este autobús va ___ el centro.|para
+Por vs. Para|Complete: Necesito estudiar ___ el examen.|para
+Por vs. Para|Complete: Cambié mi libro ___ tu libro.|por
+Por vs. Para|Complete: Lo hice ___ amor.|por
+Por vs. Para|Complete: El trabajo es ___ mañana.|para
+Por vs. Para|Complete: Gracias ___ venir.|por
+Por vs. Para|Complete: Compré flores ___ mi madre.|para
+Por vs. Para|Complete: Viajamos ___ avión.|por
+Por vs. Para|Complete: Pasamos ___ tu casa ayer.|por
+Por vs. Para|Complete: Necesito un regalo ___ mi amigo.|para
+Por vs. Para|Complete: Estudio español ___ dos horas cada día.|por
+Por vs. Para|Complete: Voy a salir ___ España mañana.|para
+Por vs. Para|Complete: Lo hice ___ accidente.|por
+Por vs. Para|Complete: Trabajo ___ una empresa grande.|para
+Por vs. Para|Complete: Este libro fue escrito ___ Cervantes.|por
+Por vs. Para|Complete: Necesito terminar esto ___ las cinco.|para
+Por vs. Para|Complete: El regalo es ___ ti.|para
+Por vs. Para|Complete: Gracias ___ todo.|por
+Por vs. Para|Complete: Vendí mi bicicleta ___ cien dólares.|por
+Por vs. Para|Complete: Voy a estudiar ___ mejorar mi español.|para
+Por vs. Para|Complete: Caminamos ___ la playa.|por
+Por vs. Para|Complete: Salgo ___ México el próximo lunes.|para
+Por vs. Para|Complete: Lo hice ___ mis padres.|por
+Por vs. Para|Complete: Este tren sale ___ Madrid.|para
+Por vs. Para|Complete: Estuve enfermo ___ tres días.|por
+Por vs. Para|Complete: Necesito entregar la tarea ___ el lunes.|para
+Por vs. Para|Complete: Hablamos ___ teléfono.|por
+Por vs. Para|Complete: Compré el libro ___ diez dólares.|por
+Por vs. Para|Complete: Trabajo ___ ganar experiencia.|para
+Por vs. Para|Complete: Gracias ___ tu ayuda.|por
+Por vs. Para|Complete: Este regalo es ___ vosotros.|para
+Por vs. Para|Complete: Estudié ___ toda la tarde.|por
